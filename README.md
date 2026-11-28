@@ -1,9 +1,15 @@
 #include <algorithm>
+
 #include <cstddef>
+
 #include <cstdint>
+
 #include <iostream>
+
 #include <limits>
+
 #include <stdexcept>
+
 #include <vector>
 
 using Array = std::vector<int>;
